@@ -39,11 +39,9 @@ export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
 ## Testing
 ```bash
 # In one terminal
-. ~/ros2_humble/ros2-linux/setup.bash
 ros2 run demo_nodes_cpp talker
 
 # In another terminal
-. ~/ros2_humble/ros2-linux/setup.bash
 ros2 run demo_nodes_py listener
 ```
 
